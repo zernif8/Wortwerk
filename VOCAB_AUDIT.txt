@@ -1,0 +1,17 @@
+Wortwerk vocabulary data audit
+entries: 5009
+POS vs first-sense POS mismatches: 0
+grammatical-article/POS review candidates: 11
+original audio refs without matching deck media: 1
+applied corrections: {'reflexive_markers': 90, 'verb_forms': 108, 'words': 1, 'text': 3}
+review candidate #1020: das Grüne [POS=die]
+review candidate #1025: das Band, -̈er [POS=der]
+review candidate #1524: das Steuer, - [POS=die]
+review candidate #2405: das Bord, -e [POS=der]
+review candidate #2919: der Gehalt, -e [POS=das]
+review candidate #3366: der Schild, -e [POS=das]
+review candidate #3977: der Kohlenstoff [POS=das]
+review candidate #4285: die Fremde [POS=der]
+review candidate #4447: das Diagramm, -e [POS=die]
+review candidate #4521: der Rasen, - [POS=das]
+review candidate #4786: die Verletzte [POS=der]
